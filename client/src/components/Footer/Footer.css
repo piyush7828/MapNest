@@ -1,0 +1,62 @@
+.f-wrapper {
+  background-color: #f8f9fa;
+  padding: 3rem 0 2rem 0;
+}
+
+.f-container {
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  padding-top: 2rem;
+}
+
+.f-top {
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.f-left {
+  gap: 1rem;
+  flex: 1;
+  min-width: 250px;
+}
+
+.f-middle {
+  gap: 0.5rem;
+  min-width: 150px;
+}
+
+.f-right {
+  gap: 0.5rem;
+  min-width: 200px;
+}
+
+.f-left img {
+  margin-bottom: 0.5rem;
+}
+
+.f-middle a:hover,
+.f-right a:hover {
+  color: var(--blue);
+  transition: color 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .f-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .f-left,
+  .f-middle,
+  .f-right {
+    align-items: center;
+    text-align: center;
+    width: 100%;
+  }
+
+  .f-wrapper {
+    padding: 2rem 0 1.5rem 0;
+  }
+}

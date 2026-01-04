@@ -1,0 +1,67 @@
+.r-card {
+    gap: 0.8rem;
+    padding: 1.2rem;
+    border-radius: 16px;
+    max-width: 100%;
+    width: 100%;
+    margin: auto;
+    transition: all 300ms ease-in;
+    position: relative;
+    z-index: 0;
+    background: white;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+  }
+  
+  .r-card>svg{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 1;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 8px;
+    border-radius: 50%;
+    backdrop-filter: blur(10px);
+  }
+  
+  .r-card > img {
+    width: 100%;
+    height: 12rem;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .r-card > :nth-child(3) {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--orange);
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+  
+  .r-card > :nth-child(4) {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--black);
+  }
+  
+  .r-card > :nth-child(5) {
+    font-size: 0.85rem;
+    width: 100%;
+    color: var(--grey);
+    line-height: 1.5;
+  }
+  
+  .r-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    cursor: pointer;
+    background: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 1) 0%,
+      rgba(250, 252, 255, 1) 100%
+    );
+    box-shadow: 0 8px 24px rgba(136, 160, 255, 0.25);
+    border-color: rgba(136, 160, 255, 0.3);
+  }
